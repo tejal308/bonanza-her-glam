@@ -1,0 +1,70 @@
+
+/* ==============================
+   OWNER CONTACT MESSAGES PAGE
+=================================*/
+
+.contact-wrapper{
+    padding-top:120px;
+    padding-bottom:80px;
+    min-height:100vh;
+    background: linear-gradient(to right,#fdfbfb,#f8f4f8);
+}
+
+/* Page Title */
+.contact-title{
+    font-family:'Playfair Display',serif;
+    font-size:36px;
+    font-weight:700;
+    color:#e91e63;
+    text-align:center;
+    margin-bottom:60px;
+}
+
+/* Contact Card */
+.contact-card{
+    border-radius:15px;
+    padding:25px;
+    margin-bottom:25px;
+    background:#fff;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    transition:0.3s;
+    border-left:6px solid #e91e63;
+}
+
+.contact-card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 15px 40px rgba(0,0,0,0.12);
+}
+
+/* Name */
+.contact-card h5{
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:10px;
+    color:#222;
+}
+
+/* Info Paragraphs */
+.contact-card p{
+    font-size:14px;
+    color:#555;
+    margin-bottom:6px;
+}
+
+/* Timestamp */
+.contact-card small{
+    display:block;
+    margin-top:10px;
+    color:#999;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .contact-title{
+        font-size:28px;
+    }
+
+    .contact-card{
+        padding:20px;
+    }
+}

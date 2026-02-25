@@ -1,0 +1,78 @@
+
+/* ===== Page Background ===== */
+.appointment-wrapper{
+    background: linear-gradient(to right, #fff5f7, #ffeef2);
+    min-height: 100vh;
+    padding-top:120px;
+    padding-bottom:80px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ===== Page Title ===== */
+.page-title{
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    color: #c2185b;
+    text-align:center;
+    margin-bottom:40px;
+}
+
+/* ===== Table Styling ===== */
+.custom-table{
+    background: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.custom-table thead{
+    background: linear-gradient(45deg,#f06292,#ec407a);
+    color: #fff;
+    font-weight: 500;
+}
+
+.custom-table th{
+    padding:15px;
+    font-size:14px;
+}
+
+.custom-table td{
+    padding:12px;
+    vertical-align: middle;
+    font-size:14px;
+}
+
+/* ===== Status Badge ===== */
+.status-badge{
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:500;
+}
+
+.status-Pending{
+    background:#fff3cd;
+    color:#856404;
+}
+
+.status-Approved{
+    background:#d4edda;
+    color:#155724;
+}
+
+.status-Rejected{
+    background:#f8d7da;
+    color:#721c24;
+}
+
+/* ===== Dropdown ===== */
+.form-select{
+    border-radius:20px;
+    border:1px solid #f06292;
+    font-size:13px;
+}
+
+.form-select:focus{
+    box-shadow:0 0 5px rgba(240,98,146,0.5);
+    border-color:#ec407a;
+}

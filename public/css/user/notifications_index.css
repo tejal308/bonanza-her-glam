@@ -1,0 +1,43 @@
+/* =========================================
+   USER NOTIFICATIONS PAGE
+========================================= */
+
+.page-wrapper{
+    padding-top:100px;
+    padding-bottom:80px;
+    min-height:100vh;
+    background:#f8f9fa;
+}
+
+.service-card{
+    background:#fff;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.1);
+}
+
+h2{
+    font-family:'Playfair Display', serif;
+    color:#e91e63;
+    margin-bottom:20px;
+}
+
+.table th, .table td{
+    vertical-align: middle !important;
+}
+
+.badge-active{
+    background:#28a745;
+    color:#fff;
+    padding:5px 10px;
+    border-radius:8px;
+    font-size:12px;
+}
+
+.badge-inactive{
+    background:#ffc107;
+    color:#000;
+    padding:5px 10px;
+    border-radius:8px;
+    font-size:12px;
+}

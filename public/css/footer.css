@@ -1,0 +1,104 @@
+ /* FOOTER */
+.footer{
+    background:#000;
+    color:#ccc;
+    padding:35px 0 22px;
+    margin-top:0;
+    font-family:'Poppins',sans-serif;
+    position:relative;
+}
+
+/* subtle gold line */
+.footer-accent{
+    height:1px;
+    width:100%;
+    background:linear-gradient(to right, transparent, #f1c6a8, transparent);
+    margin-bottom:30px;
+}
+
+/* BRAND */
+.footer-logo{
+    font-family:'Playfair Display',serif;
+    font-size:19px;
+    letter-spacing:4px;
+    color:#f1c6a8;
+}
+
+.footer-sub{
+    font-size:11px;
+    letter-spacing:3px;
+    color:#e3b59c;
+    margin-top:2px;
+}
+
+.footer-tagline{
+    font-size:11px;
+    color:#9a9a9a;
+    margin-top:6px;
+    max-width:220px;
+}
+
+/* LINKS */
+.footer-links{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+}
+
+.footer-links a{
+    color:#ccc;
+    font-size:13px;
+    text-decoration:none;
+    position:relative;
+    padding-left:14px;
+}
+
+/* dot hover (unique) */
+.footer-links a::before{
+    content:'•';
+    position:absolute;
+    left:0;
+    opacity:0;
+    color:#f1c6a8;
+    transition:0.3s;
+}
+
+.footer-links a:hover::before{
+    opacity:1;
+}
+
+.footer-links a:hover{
+    color:#f1c6a8;
+}
+
+/* SOCIAL */
+.social-title{
+    font-size:11px;
+    letter-spacing:3px;
+    color:#aaa;
+}
+
+.social-icons{
+    margin-top:10px;
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+}
+
+.social-icons a{
+    color:#ccc;
+    font-size:13px;
+    text-decoration:none;
+}
+
+.social-icons a:hover{
+    color:#f1c6a8;
+}
+
+/* BOTTOM */
+.footer-bottom{
+    text-align:center;
+    margin-top:28px;
+    font-size:10.5px;
+    color:#777;
+}

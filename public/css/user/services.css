@@ -1,0 +1,108 @@
+
+.services-wrapper{
+    padding-top:120px;
+    padding-bottom:80px;
+    background:#f8f9fa;
+    min-height:100vh;
+}
+
+.main-title{
+    font-family:'Playfair Display',serif;
+    font-size:40px;
+    font-weight:700;
+    color:#e91e63;
+    margin-bottom:60px;
+    text-align:center;
+    letter-spacing:1px;
+}
+
+.service-section{
+    margin-bottom:80px;
+}
+
+.service-title{
+    font-family:'Playfair Display',serif;
+    font-size:28px;
+    font-weight:600;
+    color:#000;
+    letter-spacing:1px;
+    margin-bottom:20px;
+}
+
+.service-img-wrapper{
+    width:100%;
+    height:350px;          /* Fixed height */
+    overflow:hidden;
+    border-radius:12px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.1);
+}
+
+.service-img{
+    width:100%;
+    height:100%;
+    object-fit:cover;      /* IMPORTANT */
+    transition:0.3s ease;
+}
+
+.service-img:hover{
+    transform:scale(1.05);
+}
+
+/* ACCORDION STYLING */
+.custom-accordion .accordion-item{
+    border:none;
+    border-bottom:1px solid #ddd;
+    background:transparent;
+}
+
+.custom-accordion .accordion-button{
+    background:#fff;
+    font-weight:500;
+    font-size:15px;
+    padding:15px;
+    color:#333;
+    border:none;
+}
+
+.custom-accordion .accordion-button:focus{
+    box-shadow:none;
+}
+
+.custom-accordion .accordion-button:not(.collapsed){
+    background:#fce4ec;
+    color:#e91e63;
+}
+
+.custom-accordion .accordion-body{
+    font-size:14px;
+    color:#555;
+    padding:15px;
+    background:#fff;
+}
+
+.accordion-button::after{
+    filter:brightness(0.5);
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .main-title{
+        font-size:30px;
+    }
+
+    .service-title{
+        font-size:22px;
+    }
+
+    .service-section{
+        text-align:center;
+    }
+
+    .service-img{
+        margin-bottom:20px;
+    }
+
+    .col-md-6{
+        text-align:center;
+    }
+}

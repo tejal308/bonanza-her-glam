@@ -1,0 +1,92 @@
+body{
+    padding-top:90px;
+    font-family:'Poppins',sans-serif;
+}
+
+/* NAVBAR */
+.navbar{
+    background:#000;
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:999;
+    padding:12px 0;
+}
+
+/* BRAND */
+.brand-box{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.brand-box img{
+    height:45px;
+}
+
+.brand-title{
+    font-family:'Playfair Display',serif;
+    font-size:22px;
+    letter-spacing:3px;
+    color:#f1c6a8;
+}
+
+.brand-sub{
+    font-size:12px;
+    color:#e91e63;
+    letter-spacing:2px;
+}
+
+.tagline{
+    font-size:11px;
+    color:#999;
+}
+
+/* MENU */
+.nav-link{
+    color:#fff !important;
+    font-size:13px;
+    margin-left:18px;
+    position:relative;
+}
+
+.nav-link i{
+    margin-right:5px;
+}
+
+.nav-link::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:-4px;
+    width:0;
+    height:1px;
+    background:#e91e63;
+    transition:0.3s;
+}
+
+.nav-link:hover::after{
+    width:100%;
+}
+
+.navbar-toggler{
+    border:1px solid #e91e63;
+}
+
+.navbar-toggler-icon{
+    filter:invert(1);
+}
+
+/* Logout Button */
+.btn-logout{
+    background:#e91e63;
+    color:#fff;
+    padding:6px 16px;
+    font-size:13px;
+    margin-left:20px;
+}
+
+.btn-logout:hover{
+    background:#c2185b;
+    color:#fff;
+}

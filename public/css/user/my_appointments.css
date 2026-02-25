@@ -1,0 +1,123 @@
+.appointment-wrapper{
+    padding-top:120px;
+    padding-bottom:80px;
+    min-height:100vh;
+    background:#f6f7fb;
+}
+
+/* Title */
+.appointment-title{
+    text-align:center;
+    font-size:36px;
+    font-weight:700;
+    color:#e91e63;
+    margin-bottom:60px;
+    font-family:'Playfair Display',serif;
+}
+
+/* Card */
+.appointment-card{
+    display:flex;
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    margin-bottom:30px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.07);
+    transition:0.3s;
+}
+
+.appointment-card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 15px 40px rgba(0,0,0,0.12);
+}
+
+/* Left Status Strip */
+.status-strip{
+    width:8px;
+}
+
+/* Status Colors */
+.strip-approved{
+    background:#4caf50;
+}
+
+.strip-rejected{
+    background:#f44336;
+}
+
+.strip-pending{
+    background:#ff9800;
+}
+
+/* Content */
+.appointment-content{
+    padding:25px;
+    width:100%;
+}
+
+.service-name{
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:15px;
+}
+
+/* Info Grid */
+.info-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px 30px;
+    font-size:14px;
+    color:#555;
+}
+
+.info-grid strong{
+    color:#000;
+}
+
+/* Status Badge */
+.status-badge{
+    display:inline-block;
+    margin-top:15px;
+    padding:6px 16px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:600;
+}
+
+.badge-approved{
+    background:#e8f5e9;
+    color:#2e7d32;
+}
+
+.badge-rejected{
+    background:#ffebee;
+    color:#c62828;
+}
+
+.badge-pending{
+    background:#fff3e0;
+    color:#ef6c00;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    .appointment-card{
+        flex-direction:column;
+    }
+
+    .status-strip{
+        width:100%;
+        height:6px;
+    }
+
+    .info-grid{
+        grid-template-columns:1fr;
+    }
+
+    .appointment-title{
+        font-size:26px;
+    }
+}
+
+

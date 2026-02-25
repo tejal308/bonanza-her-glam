@@ -1,0 +1,43 @@
+/* Page spacing */
+.admin-section {
+    padding-top: 120px;
+    padding-bottom: 40px;
+}
+
+/* Title */
+.page-title {
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #e91e63;
+}
+
+/* Card Styling */
+.admin-card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* Table Header */
+.admin-table-head {
+    background: #000;
+    color: #fff;
+}
+
+.admin-table-head th {
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+/* Buttons */
+.action-btn {
+    margin: 3px;
+    padding: 5px 12px;
+    font-size: 12px;
+}
+
+/* Alert Custom */
+.custom-alert {
+    border-radius: 6px;
+    font-size: 14px;
+}

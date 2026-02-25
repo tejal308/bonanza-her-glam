@@ -1,0 +1,151 @@
+/* HERO CAROUSEL FULL WIDTH */
+.hero-carousel {
+    width: 100%;
+    position: relative;
+}
+
+/* BLUR IMAGE */
+.hero-carousel .carousel-item img {
+    height: 600px;
+    width: 100%;
+    object-fit: cover;
+    filter: blur(5px);
+    transform: scale(1.05); /* prevents white edges after blur */
+}
+
+/* DARK GLASS OVERLAY */
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+/* TEXT CONTAINER */
+.hero-caption {
+    bottom: 30%;
+    text-align: center;
+    z-index: 2;
+}
+
+/* HIGHLIGHT TEXT */
+.hero-caption h1 {
+    font-size: 55px;
+    font-weight: 700;
+    color: #fff;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.8);
+}
+
+.hero-caption p {
+    font-size: 20px;
+    color: #fff;
+    text-shadow: 0 3px 15px rgba(0,0,0,0.8);
+}
+
+/* PREMIUM BUTTON */
+.btn-hero {
+    background: linear-gradient(45deg,#e91e63,#ff4081);
+    color: #fff;
+    padding: 12px 35px;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: 0.4s;
+    box-shadow: 0 5px 20px rgba(233,30,99,0.4);
+}
+
+.btn-hero:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 25px rgba(233,30,99,0.6);
+    color:#fff;
+}
+
+/* Responsive */
+@media(max-width:768px) {
+    .hero-carousel .carousel-item img {
+        height: 400px;
+        filter: blur(3px);
+    }
+
+    .hero-caption h1 {
+        font-size: 28px;
+    }
+}
+/* Section Title */
+.section-title {
+    color: #e91e63;
+}
+
+/* Dashboard Card */
+.dashboard-card {
+    border-radius: 15px;
+    border: none;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Service Cards */
+.service-card {
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.service-card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* Book Button */
+.btn-book {
+    background: linear-gradient(45deg,#e91e63,#ff4081);
+    color: #fff;
+    border-radius: 30px;
+    padding: 8px 25px;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-book:hover {
+    background: #c2185b;
+    color: #fff;
+}
+/* WHY SECTION BACKGROUND */
+.why-section {
+    background: linear-gradient(to right, #fff0f5, #ffe4ec);
+}
+
+/* WHY CARD */
+.why-card {
+    border: none;
+    border-radius: 20px;
+    transition: 0.4s;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.why-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* ICON STYLE */
+.why-icon i {
+    font-size: 40px;
+    color: #e91e63;
+    background: #fff;
+    padding: 20px;
+    border-radius: 50%;
+    box-shadow: 0 5px 20px rgba(233,30,99,0.3);
+}

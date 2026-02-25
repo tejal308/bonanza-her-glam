@@ -1,0 +1,92 @@
+/* ADMIN FOOTER */
+.admin-footer{
+    background:#000;
+    color:#ccc;
+    padding:35px 0 22px;
+    font-family:'Poppins',sans-serif;
+    position:relative;
+    margin-top:40px;
+}
+
+/* Gold Accent Line */
+.footer-accent{
+    height:1px;
+    width:100%;
+    background:linear-gradient(to right, transparent, #e91e63, transparent);
+    margin-bottom:30px;
+}
+
+/* BRAND */
+.footer-logo{
+    font-family:'Playfair Display',serif;
+    font-size:19px;
+    letter-spacing:4px;
+    color:#f1c6a8;
+}
+
+.footer-sub{
+    font-size:11px;
+    letter-spacing:3px;
+    color:#e91e63;
+    margin-top:2px;
+}
+
+.footer-tagline{
+    font-size:11px;
+    color:#9a9a9a;
+    margin-top:6px;
+    max-width:230px;
+}
+
+/* LINKS */
+.footer-links,
+.footer-system{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+}
+
+.footer-links a,
+.footer-system a{
+    color:#ccc;
+    font-size:13px;
+    text-decoration:none;
+    position:relative;
+    padding-left:14px;
+}
+
+/* Hover Dot Effect */
+.footer-links a::before,
+.footer-system a::before{
+    content:'•';
+    position:absolute;
+    left:0;
+    opacity:0;
+    color:#e91e63;
+    transition:0.3s;
+}
+
+.footer-links a:hover::before,
+.footer-system a:hover::before{
+    opacity:1;
+}
+
+.footer-links a:hover,
+.footer-system a:hover{
+    color:#e91e63;
+}
+
+/* SYSTEM TITLE */
+.system-title{
+    font-size:11px;
+    letter-spacing:3px;
+    color:#aaa;
+}
+
+/* BOTTOM */
+.footer-bottom{
+    text-align:center;
+    margin-top:28px;
+    font-size:10.5px;
+    color:#777;
+}

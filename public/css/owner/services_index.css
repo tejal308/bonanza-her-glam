@@ -1,0 +1,88 @@
+/* Page Wrapper */
+.page-wrapper{
+    padding-top:110px;
+    padding-bottom:50px;
+    background:#f8f9fa;
+    min-height:100vh;
+}
+
+/* Card */
+.service-card{
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    padding:25px;
+}
+
+/* Title */
+.service-card h2{
+    font-family:'Playfair Display',serif;
+    color:#e91e63;
+    margin-bottom:20px;
+}
+
+/* Add Button */
+.btn-add{
+    background:#e91e63;
+    color:#fff;
+    border:none;
+    padding:8px 18px;
+    border-radius:6px;
+    font-size:14px;
+}
+
+.btn-add:hover{
+    background:#c2185b;
+    color:#fff;
+}
+
+/* Table Header */
+.table thead{
+    background:#000;
+    color:#fff;
+}
+
+.table th{
+    font-size:14px;
+}
+
+.table td{
+    vertical-align:middle;
+    font-size:14px;
+}
+
+/* Status Badge */
+.badge-active{
+    background:#28a745;
+    padding:5px 10px;
+    border-radius:20px;
+    font-size:12px;
+}
+
+.badge-inactive{
+    background:#dc3545;
+    padding:5px 10px;
+    border-radius:20px;
+    font-size:12px;
+}
+
+/* Buttons */
+.btn-edit{
+    background:#ffc107;
+    border:none;
+    font-size:12px;
+}
+
+.btn-delete{
+    background:#dc3545;
+    border:none;
+    font-size:12px;
+}
+
+.btn-edit:hover{
+    background:#e0a800;
+}
+
+.btn-delete:hover{
+    background:#c82333;
+}

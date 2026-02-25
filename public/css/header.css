@@ -1,0 +1,152 @@
+body{
+    padding-top:80px;
+    font-family:'Poppins',sans-serif;
+}
+
+/* HEADER */
+.navbar{
+    background:#000;
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:999;
+    padding:10px 0;
+}
+
+/* BRAND */
+.brand-box{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.brand-box img{
+    height:45px;
+}
+
+.brand-title{
+    font-family:'Playfair Display',serif;
+    font-size:22px;
+    letter-spacing:3px;
+    color:#f1c6a8;
+}
+
+.brand-sub{
+    font-size:12px;
+    color:#e3b59c;
+    letter-spacing:1px;
+}
+
+.tagline{
+    font-size:11px;
+    color:#999;
+    margin-top:2px;
+}
+
+/* MENU */
+.nav-link{
+    color:#fff !important;
+    font-size:14px;
+    margin-left:22px;
+    position:relative;
+}
+
+.nav-link::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:-4px;
+    width:0;
+    height:1px;
+    background:#f1c6a8;
+    transition:0.3s;
+}
+
+.nav-link:hover::after{
+    width:100%;
+}
+
+.navbar-toggler{
+    border:1px solid #f1c6a8;
+}
+
+.navbar-toggler-icon{
+    filter:invert(1);
+}
+
+/* Buttons */
+.btn-login{
+    border:1px solid #fff;
+    color:#fff;
+    padding:6px 16px;
+    font-size:13px;
+    margin-left:20px;
+}
+
+.btn-login:hover{
+    background:#fff;
+    color:#000;
+}
+
+.btn-signup{
+    background:#e91e63;
+    color:#fff;
+    padding:6px 16px;
+    font-size:13px;
+    margin-left:10px;
+}
+
+.btn-signup:hover{
+    background:#c2185b;
+    color:#fff;
+}
+
+/* =====================================
+   🔔 NOTIFICATION DROPDOWN
+===================================== */
+
+.notification-dropdown{
+    width:300px;
+    max-height:400px;
+    overflow-y:auto;
+    border-radius:10px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.15);
+    border:none;
+}
+
+.notification-dropdown .dropdown-header{
+    font-weight:600;
+    color:#e91e63;
+    text-align:center;
+}
+
+.notification-dropdown .dropdown-item{
+    white-space:normal;
+    padding:12px 15px;
+    border-bottom:1px solid #f1f1f1;
+    transition:0.3s;
+}
+
+.notification-dropdown .dropdown-item:hover{
+    background:#fce4ec;
+}
+
+.notification-dropdown .dropdown-item:last-child{
+    border-bottom:none;
+}
+
+/* Red Badge Animation */
+.badge{
+    font-size:10px;
+    padding:5px 6px;
+}
+
+/* Scrollbar Styling */
+.notification-dropdown::-webkit-scrollbar{
+    width:5px;
+}
+
+.notification-dropdown::-webkit-scrollbar-thumb{
+    background:#e91e63;
+    border-radius:10px;
+}

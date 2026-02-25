@@ -1,0 +1,80 @@
+/* HERO SECTION */
+.about-hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('/images/about-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 90px 0;
+    color: #fff;
+}
+
+.about-hero h1 {
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.about-hero p {
+    font-size: 18px;
+    margin-top: 10px;
+    color: #f5c27a;
+}
+
+/* MAIN ABOUT SECTION */
+.about-section {
+    padding: 70px 0;
+}
+
+.about-section h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.about-section p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.8;
+}
+
+/* CARD */
+.about-card {
+    background: #000;
+    color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.about-card h3 {
+    color: #f5c27a;
+    margin-bottom: 15px;
+}
+
+.about-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.about-card ul li {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+/* HIGHLIGHT SECTION */
+.about-highlight {
+    background: #555;
+    color: #fff;
+    padding: 60px 0;
+}
+
+.about-highlight h2 {
+    color: #f5c27a;
+    margin-bottom: 15px;
+}
+
+.about-highlight p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 16px;
+    color: #ccc;
+}

@@ -1,0 +1,42 @@
+body {
+    background: linear-gradient(135deg, #ffe6f0, #fff5f9);
+}
+
+.login-section {
+    margin-top: 130px;
+    margin-bottom: 60px;
+}
+
+.login-card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(233, 30, 99, 0.15);
+    transition: 0.3s;
+}
+
+.login-card:hover {
+    transform: translateY(-5px);
+}
+
+.login-title {
+    font-family: 'Playfair Display', serif;
+    color: #e91e63;
+}
+
+.form-control {
+    border-radius: 12px;
+    padding: 12px;
+}
+
+.btn-glam {
+    background: linear-gradient(45deg, #e91e63, #ff4081);
+    color: #fff;
+    padding: 12px;
+    border-radius: 12px;
+    font-weight: 600;
+    border: none;
+}
+
+.btn-glam:hover {
+    background: linear-gradient(45deg, #c2185b, #e91e63);
+}
